@@ -1,0 +1,8 @@
+# Block all bots from sensitive routes
+User-agent: *
+Disallow: /api/raw/
+Disallow: /api/paste
+Disallow: /p/
+
+# Allow public routes
+Allow: /
